@@ -1,5 +1,8 @@
 # Rede social — projeto Django
 
+![Python](https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-7C3AED?style=for-the-badge&logo=django&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
+
+
 Aplicação web educacional de microblogging, inspirada no conceito de uma rede social. O objetivo é praticar autenticação, relacionamentos entre modelos, templates e desenvolvimento back-end com Django.
 
 ## Funcionalidades implementadas
